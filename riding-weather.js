@@ -1349,6 +1349,582 @@ const CX_EVENTS=[
   "riders": []
  }
 ];
+// Rider evidence by event: national selection, published programme, or conditional participation; last checked 2026-12-15.
+const CX_RIDER_RECORDS={
+ "2026-12-19": [
+  [
+   "Mathieu van der Poel",
+   "Alpecin–Premier Tech",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "마티유 반더폴"
+  ],
+  [
+   "Wout van Aert",
+   "Visma | Lease a Bike",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "바우트 반아르트"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "티보르 델 그로소"
+  ],
+  [
+   "Emiel Verstrynge",
+   "Crelan–Corendon",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "에미엘 페르스트린허"
+  ],
+  [
+   "Joris Nieuwenhuis",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "요리스 니우벤하위스"
+  ],
+  [
+   "Ryan Kamp",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "라이언 캄프"
+  ],
+  [
+   "Mees Hendrikx",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "메스 헨드릭스"
+  ],
+  [
+   "David Haverdings",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "다비드 하베르딩스"
+  ],
+  [
+   "Danny van Lierop",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "다니 판 리롭"
+  ],
+  [
+   "Remon Delnoije",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "레몬 델노이예"
+  ],
+  [
+   "Michael Vanthourenhout",
+   "Pauwels Sauzen–Altez",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "미하엘 판투런하우트"
+  ],
+  [
+   "Joran Wyseure",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "요란 비세우러"
+  ],
+  [
+   "Jente Michels",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "옌테 미헬스"
+  ],
+  [
+   "Gerben Kuypers",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "헤르번 카위퍼르스"
+  ],
+  [
+   "Toon Vandebosch",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "톤 판덴보스"
+  ],
+  [
+   "Witse Meeussen",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "비체 메이우센"
+  ],
+  [
+   "Jarno Bellens",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "야르노 벨런스"
+  ],
+  [
+   "Loïc Vanlaere",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "로이크 판라러"
+  ]
+ ],
+ "2026-12-20": [
+  [
+   "Mathieu van der Poel",
+   "Alpecin–Premier Tech",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "마티유 반더폴"
+  ],
+  [
+   "Wout van Aert",
+   "Visma | Lease a Bike",
+   "출전 예정",
+   "https://www.teamvismaleaseabike.com/news/news/cross-season-2026-2027-who-rides-where-and-when/",
+   "바우트 반아르트"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "티보르 델 그로소"
+  ],
+  [
+   "Emiel Verstrynge",
+   "Crelan–Corendon",
+   "출전 예정",
+   "https://www.wielerkrant.be/nieuws/2026-12-09/programma-bekend-crelan-corendon-heeft-belangrijk-nieuws-over-verstrynge-en-het-wk",
+   "에미엘 페르스트린허"
+  ],
+  [
+   "Joris Nieuwenhuis",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "요리스 니우벤하위스"
+  ],
+  [
+   "Ryan Kamp",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "라이언 캄프"
+  ],
+  [
+   "Mees Hendrikx",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "메스 헨드릭스"
+  ],
+  [
+   "David Haverdings",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "다비드 하베르딩스"
+  ],
+  [
+   "Danny van Lierop",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "다니 판 리롭"
+  ],
+  [
+   "Remon Delnoije",
+   "네덜란드",
+   "대표팀 선발",
+   "https://www.veldritkrant.be/nieuws/2026-12-14/wereldbeker-veldrijden-nederlandse-selecties-voor-komend-weekend",
+   "레몬 델노이예"
+  ]
+ ],
+ "2026-12-26": [
+  [
+   "Mathieu van der Poel",
+   "Alpecin–Premier Tech",
+   "출전 예정",
+   "https://www.cyclingnews.com/pro-cycling/teams-riders/mathieu-van-der-poel-reveals-seven-race-cyclo-cross-calendar-culminating-in-bid-for-ninth-world-title/",
+   "마티유 반더폴"
+  ],
+  [
+   "Wout van Aert",
+   "Visma | Lease a Bike",
+   "출전 예정",
+   "https://www.teamvismaleaseabike.com/news/news/cross-season-2026-2027-who-rides-where-and-when/",
+   "바우트 반아르트"
+  ],
+  [
+   "Thibau Nys",
+   "Baloise Insurance–Het Poetsbureau Lions",
+   "출전 예정",
+   "https://www.idlprocycling.com/cyclo-cross/thibau-nys-once-again-takes-a-different-path-than-van-der-poel-and-van-aert-in-the-cyclocross-calendar",
+   "티보 니스"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "발표 일정",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ],
+  [
+   "Emiel Verstrynge",
+   "Crelan–Corendon",
+   "출전 예정",
+   "https://www.wielerkrant.be/nieuws/2026-12-09/programma-bekend-crelan-corendon-heeft-belangrijk-nieuws-over-verstrynge-en-het-wk",
+   "에미엘 페르스트린허"
+  ]
+ ],
+ "2027-01-03": [
+  [
+   "Mathieu van der Poel",
+   "Alpecin–Premier Tech",
+   "출전 예정",
+   "https://www.cyclingnews.com/pro-cycling/teams-riders/mathieu-van-der-poel-reveals-seven-race-cyclo-cross-calendar-culminating-in-bid-for-ninth-world-title/",
+   "마티유 반더폴"
+  ],
+  [
+   "Wout van Aert",
+   "Visma | Lease a Bike",
+   "출전 예정",
+   "https://www.teamvismaleaseabike.com/news/news/cross-season-2026-2027-who-rides-where-and-when/",
+   "바우트 반아르트"
+  ],
+  [
+   "Thibau Nys",
+   "Baloise Insurance–Het Poetsbureau Lions",
+   "출전 예정",
+   "https://www.idlprocycling.com/cyclo-cross/thibau-nys-once-again-takes-a-different-path-than-van-der-poel-and-van-aert-in-the-cyclocross-calendar",
+   "티보 니스"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "발표 일정",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ],
+  [
+   "Emiel Verstrynge",
+   "Crelan–Corendon",
+   "출전 예정",
+   "https://www.wielerkrant.be/nieuws/2026-12-09/programma-bekend-crelan-corendon-heeft-belangrijk-nieuws-over-verstrynge-en-het-wk",
+   "에미엘 페르스트린허"
+  ]
+ ],
+ "2027-01-23": [
+  [
+   "Mathieu van der Poel",
+   "Alpecin–Premier Tech",
+   "미확정 (TBC)",
+   "https://www.cyclingnews.com/pro-cycling/teams-riders/mathieu-van-der-poel-reveals-seven-race-cyclo-cross-calendar-culminating-in-bid-for-ninth-world-title/",
+   "마티유 반더폴"
+  ],
+  [
+   "Wout van Aert",
+   "Visma | Lease a Bike",
+   "출전 예정",
+   "https://www.teamvismaleaseabike.com/news/news/cross-season-2026-2027-who-rides-where-and-when/",
+   "바우트 반아르트"
+  ],
+  [
+   "Thibau Nys",
+   "Baloise Insurance–Het Poetsbureau Lions",
+   "미확정 (TBC)",
+   "https://www.idlprocycling.com/cyclo-cross/thibau-nys-once-again-takes-a-different-path-than-van-der-poel-and-van-aert-in-the-cyclocross-calendar",
+   "티보 니스"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "발표 일정",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ]
+ ],
+ "2027-01-24": [
+  [
+   "Mathieu van der Poel",
+   "Alpecin–Premier Tech",
+   "출전 예정",
+   "https://www.cyclingnews.com/pro-cycling/teams-riders/mathieu-van-der-poel-reveals-seven-race-cyclo-cross-calendar-culminating-in-bid-for-ninth-world-title/",
+   "마티유 반더폴"
+  ],
+  [
+   "Thibau Nys",
+   "Baloise Insurance–Het Poetsbureau Lions",
+   "출전 예정",
+   "https://www.idlprocycling.com/cyclo-cross/thibau-nys-once-again-takes-a-different-path-than-van-der-poel-and-van-aert-in-the-cyclocross-calendar",
+   "티보 니스"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "발표 일정",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ]
+ ],
+ "2027-01-31": [
+  [
+   "Mathieu van der Poel",
+   "Alpecin–Premier Tech",
+   "대표팀 선발 조건",
+   "https://www.cyclingnews.com/pro-cycling/teams-riders/mathieu-van-der-poel-reveals-seven-race-cyclo-cross-calendar-culminating-in-bid-for-ninth-world-title/",
+   "마티유 반더폴"
+  ],
+  [
+   "Wout van Aert",
+   "Visma | Lease a Bike",
+   "대표팀 선발 조건",
+   "https://www.teamvismaleaseabike.com/news/news/cross-season-2026-2027-who-rides-where-and-when/",
+   "바우트 반아르트"
+  ],
+  [
+   "Thibau Nys",
+   "Baloise Insurance–Het Poetsbureau Lions",
+   "대표팀 선발 조건",
+   "https://www.idlprocycling.com/cyclo-cross/thibau-nys-once-again-takes-a-different-path-than-van-der-poel-and-van-aert-in-the-cyclocross-calendar",
+   "티보 니스"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "대표팀 선발 조건",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ]
+ ],
+ "2026-11-27": [
+  [
+   "Thibau Nys",
+   "Baloise Insurance–Het Poetsbureau Lions",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "티보 니스"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "발표 일정",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ],
+  [
+   "Michael Vanthourenhout",
+   "Pauwels Sauzen–Altez",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "미하엘 판투런하우트"
+  ],
+  [
+   "Joran Wyseure",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "요란 비세우러"
+  ],
+  [
+   "Jente Michels",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "옌테 미헬스"
+  ],
+  [
+   "Gerben Kuypers",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "헤르번 카위퍼르스"
+  ],
+  [
+   "Laurens Sweeck",
+   "Crelan–Corendon",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "로렌스 스위크"
+  ]
+ ],
+ "2026-11-29": [
+  [
+   "Thibau Nys",
+   "Baloise Insurance–Het Poetsbureau Lions",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "티보 니스"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "발표 일정",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ],
+  [
+   "Michael Vanthourenhout",
+   "Pauwels Sauzen–Altez",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "미하엘 판투런하우트"
+  ],
+  [
+   "Joran Wyseure",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "요란 비세우러"
+  ],
+  [
+   "Jente Michels",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "옌테 미헬스"
+  ],
+  [
+   "Gerben Kuypers",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "헤르번 카위퍼르스"
+  ],
+  [
+   "Laurens Sweeck",
+   "Crelan–Corendon",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "로렌스 스위크"
+  ]
+ ],
+ "2026-12-27": [
+  [
+   "Thibau Nys",
+   "Baloise Insurance–Het Poetsbureau Lions",
+   "출전 예정",
+   "https://www.idlprocycling.com/cyclo-cross/thibau-nys-once-again-takes-a-different-path-than-van-der-poel-and-van-aert-in-the-cyclocross-calendar",
+   "티보 니스"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "발표 일정",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ],
+  [
+   "Emiel Verstrynge",
+   "Crelan–Corendon",
+   "출전 예정",
+   "https://www.wielerkrant.be/nieuws/2026-12-09/programma-bekend-crelan-corendon-heeft-belangrijk-nieuws-over-verstrynge-en-het-wk",
+   "에미엘 페르스트린허"
+  ]
+ ],
+ "2026-12-29": [
+  [
+   "Thibau Nys",
+   "Baloise Insurance–Het Poetsbureau Lions",
+   "미확정 (TBC)",
+   "https://www.idlprocycling.com/cyclo-cross/thibau-nys-once-again-takes-a-different-path-than-van-der-poel-and-van-aert-in-the-cyclocross-calendar",
+   "티보 니스"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "발표 일정",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ]
+ ],
+ "2027-01-17": [
+  [
+   "Thibau Nys",
+   "Baloise Insurance–Het Poetsbureau Lions",
+   "출전 예정",
+   "https://www.idlprocycling.com/cyclo-cross/thibau-nys-once-again-takes-a-different-path-than-van-der-poel-and-van-aert-in-the-cyclocross-calendar",
+   "티보 니스"
+  ],
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "발표 일정",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ]
+ ],
+ "2026-12-13": [
+  [
+   "Tibor Del Grosso",
+   "Alpecin–Premier Tech",
+   "발표 일정",
+   "https://www.wielerkrant.be/nieuws/2026-11-23/thibau-nys-is-gewaarschuwd-crossprogramma-van-tibor-del-grosso-bekend",
+   "티보르 델 그로소"
+  ],
+  [
+   "Emiel Verstrynge",
+   "Crelan–Corendon",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "에미엘 페르스트린허"
+  ],
+  [
+   "Michael Vanthourenhout",
+   "Pauwels Sauzen–Altez",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "미하엘 판투런하우트"
+  ],
+  [
+   "Joran Wyseure",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "요란 비세우러"
+  ],
+  [
+   "Jente Michels",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "옌테 미헬스"
+  ],
+  [
+   "Gerben Kuypers",
+   "벨기에",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "헤르번 카위퍼르스"
+  ],
+  [
+   "Laurens Sweeck",
+   "Crelan–Corendon",
+   "대표팀 선발",
+   "https://www.belgiancycling.be/news/nationale-selecties-wereldbeker-cyclocross-antwerpen-5/",
+   "로렌스 스위크"
+  ],
+  [
+   "Cameron Mason",
+   "영국",
+   "경기 출전 확인",
+   "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-glasgow-2026/men-elite/results/",
+   "캐머런 메이슨"
+  ]
+ ]
+};
+for(const event of CX_EVENTS)event.riders=CX_RIDER_RECORDS[event.start]||[];
 UCI_EVENTS.push(...CX_EVENTS);
 UCI_EVENTS.sort((a,b)=>a.start.localeCompare(b.start)||a.name.localeCompare(b.name));
 const UCI_NOW=new Date();
@@ -1381,7 +1957,11 @@ function uciRaceButton(e){
  const t=document.createElement('span'),title=document.createElement('strong'),sub=document.createElement('small');
  title.textContent=(e.discipline==='cx'?'[CX] ':'[ROAD] ')+e.name;
  sub.textContent=uciShort(e.start)+(e.start===e.end?'':' ~ '+uciShort(e.end))+(e.kst?' · '+e.kst+' KST (남자 엘리트)':'')+' · '+e.country+' '+e.city;
- t.append(title,sub);const arrow=document.createElement('span');arrow.textContent='›';b.append(t,arrow);
+ t.append(title,sub);
+ if(e.discipline==='cx'&&e.riders.length){
+   const preview=document.createElement('small');preview.style.display='block';preview.style.marginTop='4px';preview.textContent='주요 선수: '+e.riders.slice(0,3).map(r=>r[4]||r[0]).join(' · ')+(e.riders.length>3?' 외 '+(e.riders.length-3)+'명':'');t.append(preview);
+ }
+ const arrow=document.createElement('span');arrow.textContent='›';b.append(t,arrow);
  b.addEventListener('click',()=>uciShowRace(e));return b;
 }
 async function uciShowRace(e){
@@ -1394,18 +1974,22 @@ async function uciShowRace(e){
    const broadcast=document.createElement('a');broadcast.className='uci-link';broadcast.href='https://www.uci.org/watch-uci-events/74lrepukG4z4gIeSaQxANg';broadcast.target='_blank';broadcast.rel='noopener noreferrer';broadcast.textContent='공식 중계 안내 ↗ (한국 시청 가능 여부 미확인)';detail.append(broadcast);
  }
  const label=document.createElement('div');label.className='uci-note';label.style.marginTop='10px';
- label.textContent='주요 출전 선수 · 확정 명단에 있는 선수 (캐릭터는 스타일화한 아이콘)';
+ label.textContent=e.discipline==='cx'?'주요 출전 선수 · 남자 엘리트 · 대표팀 선발 / 발표 일정 / 미확정 구분 (12/15 확인)':'주요 출전 선수 · 기존 로드 명단';
  detail.append(label);
  if(e.riders.length){
    const row=document.createElement('div');row.className='uci-riders';
-   e.riders.forEach(([name,team],i)=>{
+   e.riders.forEach(([name,team,status,source,ko],i)=>{
      const card=document.createElement('div');card.className='uci-rider';
      const art=document.createElement('div');art.className='uci-rider-art';art.textContent=['🚴🏻','🚴🏽','🚴🏼','🚴'][i%4];
-     const n=document.createElement('div');n.className='uci-rider-name';n.textContent=name;
+     const n=document.createElement('div');n.className='uci-rider-name';n.textContent=ko||name;if(ko)n.title=name;
      const t=document.createElement('div');t.className='uci-rider-team';t.textContent=team;
-     card.append(art,n,t);row.append(card);
+     card.append(art,n,t);
+     if(ko){const en=document.createElement('div');en.className='uci-rider-team';en.textContent=name;card.append(en);}
+     if(status){const s=document.createElement('div');s.className='uci-rider-team';s.style.fontWeight='700';s.style.color=status.includes('미확정')||status.includes('조건')?'#a35a12':status==='대표팀 선발'||status==='경기 출전 확인'?'#18764f':'#245b99';s.textContent=status;card.append(s);}
+     if(source){const a=document.createElement('a');a.className='uci-link';a.href=source;a.target='_blank';a.rel='noopener noreferrer';a.textContent='출처 ↗';card.append(a);}
+     row.append(card);
    });detail.append(row);
- }else{const p=document.createElement('p');p.className='uci-note';p.textContent='확정 참가 선수 정보가 확인되지 않아 표시하지 않습니다.';detail.append(p);}
+ }else{const p=document.createElement('p');p.className='uci-note';p.textContent='확인 가능한 대표팀 선발 명단 및 시즌 출전 계획이 아직 없습니다.';detail.append(p);}
  const when=e.startTime?('경기 시작 '+e.startTime+' (현지시간)'+(e.kst?' / '+e.kst+' KST':'')):'경기 시작 시각 미확인';
  const today=uciDate(new Date()),end=uciDate(new Date(Date.now()+13*86400000));
  if(e.end<today||e.start>end){
