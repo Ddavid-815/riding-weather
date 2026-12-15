@@ -1125,8 +1125,234 @@ const UCI_EVENTS=[
  {id:'guangxi26',name:'투어 오브 광시',start:'2026-10-13',end:'2026-10-18',city:'충쭤',country:'중국',lat:22.4044,lon:107.3539,tz:'Asia/Shanghai',startTime:null,url:'https://www.uci.org/discipline/road/6TBjsDD8902tud440iv1Cu?tab=calendar',riders:[['Paul Magnier','Soudal Quick-Step'],['Olav Kooij','Decathlon CMA CGM'],['Juan Ayuso','Lidl–Trek'],['Kaden Groves','Alpecin–Premier Tech']]},
  {id:'guangxiwomen26',name:'투어 오브 광시 (여자)',start:'2026-10-18',end:'2026-10-18',city:'난닝',country:'중국',lat:22.817,lon:108.3669,tz:'Asia/Shanghai',startTime:null,url:'https://www.uci.org/discipline/road/6TBjsDD8902tud440iv1Cu?tab=calendar',riders:[]}
 ];
+// 2026–27 CX World Cup and World Championships (Men Elite). Source: official UCI / Flanders Classics programme, verified 2026-12-15.
+const CX_EVENTS=[
+ {
+  "id": "cx2026-11-27",
+  "discipline": "cx",
+  "name": "오스트라바 월드컵",
+  "start": "2026-11-27",
+  "end": "2026-11-27",
+  "city": "오스트라바",
+  "country": "체코",
+  "lat": 49.83,
+  "lon": 18.29,
+  "tz": "Europe/Prague",
+  "startTime": null,
+  "kst": null,
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar",
+  "round": 1,
+  "riders": []
+ },
+ {
+  "id": "cx2026-11-29",
+  "discipline": "cx",
+  "name": "타보르 월드컵",
+  "start": "2026-11-29",
+  "end": "2026-11-29",
+  "city": "타보르",
+  "country": "체코",
+  "lat": 49.41,
+  "lon": 14.66,
+  "tz": "Europe/Prague",
+  "startTime": null,
+  "kst": null,
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar",
+  "round": 2,
+  "riders": []
+ },
+ {
+  "id": "cx2026-12-13",
+  "discipline": "cx",
+  "name": "글래스고 월드컵",
+  "start": "2026-12-13",
+  "end": "2026-12-13",
+  "city": "글래스고",
+  "country": "영국",
+  "lat": 55.87,
+  "lon": -4.29,
+  "tz": "Europe/London",
+  "startTime": null,
+  "kst": null,
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar",
+  "round": 3,
+  "riders": []
+ },
+ {
+  "id": "cx2026-12-19",
+  "discipline": "cx",
+  "name": "앤트워프 월드컵",
+  "start": "2026-12-19",
+  "end": "2026-12-19",
+  "city": "앤트워프",
+  "country": "벨기에",
+  "lat": 51.22,
+  "lon": 4.38,
+  "tz": "Europe/Brussels",
+  "startTime": "15:10",
+  "kst": "23:10",
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/antwerpen-2",
+  "round": 4,
+  "riders": []
+ },
+ {
+  "id": "cx2026-12-20",
+  "discipline": "cx",
+  "name": "콕세이더 월드컵",
+  "start": "2026-12-20",
+  "end": "2026-12-20",
+  "city": "콕세이더",
+  "country": "벨기에",
+  "lat": 51.1,
+  "lon": 2.65,
+  "tz": "Europe/Brussels",
+  "startTime": "15:10",
+  "kst": "23:10",
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/koksijde-3",
+  "round": 5,
+  "riders": []
+ },
+ {
+  "id": "cx2026-12-26",
+  "discipline": "cx",
+  "name": "가베레 월드컵",
+  "start": "2026-12-26",
+  "end": "2026-12-26",
+  "city": "가베레",
+  "country": "벨기에",
+  "lat": 50.93,
+  "lon": 3.66,
+  "tz": "Europe/Brussels",
+  "startTime": "15:10",
+  "kst": "23:10",
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/gavere-4",
+  "round": 6,
+  "riders": []
+ },
+ {
+  "id": "cx2026-12-27",
+  "discipline": "cx",
+  "name": "나뮈르 월드컵",
+  "start": "2026-12-27",
+  "end": "2026-12-27",
+  "city": "나뮈르",
+  "country": "벨기에",
+  "lat": 50.46,
+  "lon": 4.86,
+  "tz": "Europe/Brussels",
+  "startTime": "15:10",
+  "kst": "23:10",
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/namur-7",
+  "round": 7,
+  "riders": []
+ },
+ {
+  "id": "cx2026-12-29",
+  "discipline": "cx",
+  "name": "브장송 월드컵",
+  "start": "2026-12-29",
+  "end": "2026-12-29",
+  "city": "브장송",
+  "country": "프랑스",
+  "lat": 47.24,
+  "lon": 6.02,
+  "tz": "Europe/Paris",
+  "startTime": "15:10",
+  "kst": "23:10",
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/besancon-2",
+  "round": 8,
+  "riders": []
+ },
+ {
+  "id": "cx2027-01-03",
+  "discipline": "cx",
+  "name": "존호번 월드컵",
+  "start": "2027-01-03",
+  "end": "2027-01-03",
+  "city": "존호번",
+  "country": "벨기에",
+  "lat": 50.99,
+  "lon": 5.37,
+  "tz": "Europe/Brussels",
+  "startTime": "15:10",
+  "kst": "23:10",
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/zonhoven-4",
+  "round": 9,
+  "riders": []
+ },
+ {
+  "id": "cx2027-01-17",
+  "discipline": "cx",
+  "name": "베니도름 월드컵",
+  "start": "2027-01-17",
+  "end": "2027-01-17",
+  "city": "베니도름",
+  "country": "스페인",
+  "lat": 38.54,
+  "lon": -0.13,
+  "tz": "Europe/Madrid",
+  "startTime": "15:10",
+  "kst": "23:10",
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/benidorm-4",
+  "round": 10,
+  "riders": []
+ },
+ {
+  "id": "cx2027-01-23",
+  "discipline": "cx",
+  "name": "함메 월드컵",
+  "start": "2027-01-23",
+  "end": "2027-01-23",
+  "city": "함메",
+  "country": "벨기에",
+  "lat": 51.1,
+  "lon": 4.14,
+  "tz": "Europe/Brussels",
+  "startTime": "15:10",
+  "kst": "23:10",
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/hamme",
+  "round": 11,
+  "riders": []
+ },
+ {
+  "id": "cx2027-01-24",
+  "discipline": "cx",
+  "name": "호헤르헤이더 월드컵",
+  "start": "2027-01-24",
+  "end": "2027-01-24",
+  "city": "호헤르헤이더",
+  "country": "네덜란드",
+  "lat": 51.42,
+  "lon": 4.33,
+  "tz": "Europe/Amsterdam",
+  "startTime": "15:10",
+  "kst": "23:10",
+  "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/hoogerheide-6",
+  "round": 12,
+  "riders": []
+ },
+ {
+  "id": "cx2027-01-31",
+  "discipline": "cx",
+  "name": "오스텐더 세계선수권",
+  "start": "2027-01-31",
+  "end": "2027-01-31",
+  "city": "오스텐더",
+  "country": "벨기에",
+  "lat": 51.23,
+  "lon": 2.9,
+  "tz": "Europe/Brussels",
+  "startTime": "15:10",
+  "kst": "23:10",
+  "url": "https://www.ostend2027.com/nl/programma",
+  "round": 0,
+  "riders": []
+ }
+];
+UCI_EVENTS.push(...CX_EVENTS);
+UCI_EVENTS.sort((a,b)=>a.start.localeCompare(b.start)||a.name.localeCompare(b.name));
 const UCI_NOW=new Date();
-function uciDate(d){return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);}
+function uciDate(d){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);}
 function uciWeekRange(){
  const ymd=uciDate(new Date()),[y,m,d]=ymd.split('-').map(Number);
  const day=new Date(Date.UTC(y,m-1,d)),mon=(day.getUTCDay()+6)%7;
@@ -1135,26 +1361,38 @@ function uciWeekRange(){
 }
 function uciShort(s){return s.slice(5).replace('-','/');}
 function uciRender(){
- const [a,b]=uciWeekRange(),events=UCI_EVENTS.filter(e=>e.start<=b&&e.end>=a);
- document.getElementById('uciWeek').textContent=uciShort(a)+' ~ '+uciShort(b)+' · 남녀 WorldTour';
+ const [a,b]=uciWeekRange(),today=uciDate(new Date());
+ const week=UCI_EVENTS.filter(e=>e.start<=b&&e.end>=a);
+ const upcoming=UCI_EVENTS.filter(e=>e.start>b);
+ const events=week.length?week:upcoming.filter(e=>e.start===upcoming[0]?.start);
+ const fallback=!week.length&&events.length>0;
+ document.querySelector('.uci-strip-title').textContent='🚴 UCI 경기 일정';
+ document.querySelector('.uci-strip').setAttribute('aria-label','UCI 로드 및 사이클로크로스 경기 일정');
+ document.getElementById('uciArchiveToggle').textContent='전체 일정 ▾';
+ document.getElementById('uciWeek').textContent=(fallback?'다음 경기':uciShort(a)+' ~ '+uciShort(b))+' · 로드 / 사이클로크로스';
  const box=document.getElementById('uciSchedule'),empty=events.length===0;
  document.querySelector('.uci-strip')?.classList.toggle('uci-no-events',empty);
- if(empty)document.getElementById('uciWeek').textContent='이번 주 예정 경기 없음 · 최근 경기 보기';
+ if(empty)document.getElementById('uciWeek').textContent='이번 주 예정 경기 없음 · 전체 일정 보기';
  box.replaceChildren();
  if(!empty)events.forEach(e=>box.appendChild(uciRaceButton(e)));
 }
 function uciRaceButton(e){
  const b=document.createElement('button');b.className='uci-event';b.type='button';
  const t=document.createElement('span'),title=document.createElement('strong'),sub=document.createElement('small');
- title.textContent=e.name;sub.textContent=uciShort(e.start)+(e.start===e.end?'':' ~ '+uciShort(e.end))+' · '+e.country+' '+e.city;
+ title.textContent=(e.discipline==='cx'?'[CX] ':'[ROAD] ')+e.name;
+ sub.textContent=uciShort(e.start)+(e.start===e.end?'':' ~ '+uciShort(e.end))+(e.kst?' · '+e.kst+' KST (남자 엘리트)':'')+' · '+e.country+' '+e.city;
  t.append(title,sub);const arrow=document.createElement('span');arrow.textContent='›';b.append(t,arrow);
  b.addEventListener('click',()=>uciShowRace(e));return b;
 }
 async function uciShowRace(e){
  const detail=document.getElementById('uciDetail');detail.classList.add('show');detail.replaceChildren();
- const heading=document.createElement('h3');heading.textContent=e.name+' · '+e.city;detail.append(heading);
+ const heading=document.createElement('h3');heading.textContent=(e.discipline==='cx'?'사이클로크로스 · ':'로드 · ')+e.name+' · '+e.city;detail.append(heading);
  const weather=document.createElement('div');weather.className='uci-weather';weather.textContent='ECMWF IFS 경기 지역 예보 확인 중…';detail.append(weather);
  const link=document.createElement('a');link.className='uci-link';link.href=e.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='대회·공식 일정 확인 ↗';detail.append(link);
+ if(e.discipline==='cx'){
+   const raceInfo=document.createElement('p');raceInfo.className='uci-note';raceInfo.textContent=e.kst?'남자 엘리트 · '+e.kst+' KST / '+e.startTime+' 현지시간 (변경 가능)':'남자 엘리트 · 시작 시각 미확인';detail.append(raceInfo);
+   const broadcast=document.createElement('a');broadcast.className='uci-link';broadcast.href='https://www.uci.org/watch-uci-events/74lrepukG4z4gIeSaQxANg';broadcast.target='_blank';broadcast.rel='noopener noreferrer';broadcast.textContent='공식 중계 안내 ↗ (한국 시청 가능 여부 미확인)';detail.append(broadcast);
+ }
  const label=document.createElement('div');label.className='uci-note';label.style.marginTop='10px';
  label.textContent='주요 출전 선수 · 확정 명단에 있는 선수 (캐릭터는 스타일화한 아이콘)';
  detail.append(label);
@@ -1168,7 +1406,7 @@ async function uciShowRace(e){
      card.append(art,n,t);row.append(card);
    });detail.append(row);
  }else{const p=document.createElement('p');p.className='uci-note';p.textContent='확정 참가 선수 정보가 확인되지 않아 표시하지 않습니다.';detail.append(p);}
- const when=e.startTime?('경기 시작 '+e.startTime+' (현지시간)'):'경기 시작 시각 미확인';
+ const when=e.startTime?('경기 시작 '+e.startTime+' (현지시간)'+(e.kst?' / '+e.kst+' KST':'')):'경기 시작 시각 미확인';
  const today=uciDate(new Date()),end=uciDate(new Date(Date.now()+13*86400000));
  if(e.end<today||e.start>end){
    weather.textContent=when+' · 14일 예보 범위 밖이므로 경기 시각 날씨를 표시할 수 없습니다.';return;
@@ -1182,18 +1420,20 @@ async function uciShowRace(e){
    const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),10000);
    let resp;try{resp=await fetch(api,{signal:controller.signal});}finally{clearTimeout(timer);}
    if(!resp.ok)throw Error('HTTP '+resp.status);
-   const json=await resp.json(),times=json.hourly?.time||[],idx=times.findIndex(t=>t.startsWith(e.start)&&(e.startTime?t.slice(11,16)===e.startTime:t.slice(11,13)==='12'));
+   const json=await resp.json(),times=json.hourly?.time||[],idx=times.findIndex(t=>t.startsWith(e.start)&&(e.startTime?t.slice(11,13)===e.startTime.slice(0,2):t.slice(11,13)==='12'));
    if(idx<0){weather.textContent=when+' · 해당 시각 예보 자료가 없습니다.';return;}
-   const h=json.hourly;weather.textContent=(e.startTime?'경기 시작':'경기 날짜 12:00 기준')+' · '+e.city+' 현지 '+times[idx].replace('T',' ')+' | '+Number(h.temperature_2m[idx]).toFixed(1)+'°C · 강수 '+Number(h.precipitation[idx]).toFixed(1)+'mm/h · 풍속 '+Number(h.wind_speed_10m[idx]).toFixed(1)+'m/s (ECMWF IFS)';
+   const h=json.hourly;weather.textContent=(e.startTime?'경기 시작 시간대 예보':'경기 날짜 12:00 기준')+' · '+e.city+' 현지 '+times[idx].replace('T',' ')+' | '+Number(h.temperature_2m[idx]).toFixed(1)+'°C · 강수 '+Number(h.precipitation[idx]).toFixed(1)+'mm/h · 풍속 '+Number(h.wind_speed_10m[idx]).toFixed(1)+'m/s (ECMWF IFS)';
  }catch(err){weather.textContent=when+' · 기상 API 연결 실패. 잠시 후 다시 선택해 주세요.';}
 }
 document.getElementById('uciArchiveToggle').addEventListener('click',()=>{
  const box=document.getElementById('uciSchedule'),open=box.dataset.archive==='yes';
  box.dataset.archive=open?'no':'yes';
- document.getElementById('uciArchiveToggle').textContent=open?'최근 경기 ▾':'접기 ▴';
+ document.getElementById('uciArchiveToggle').textContent=open?'전체 일정 ▾':'접기 ▴';
  document.querySelector('.uci-strip')?.classList.remove('uci-no-events');
  if(open){uciRender();document.getElementById('uciDetail').classList.remove('show');return;}
  box.replaceChildren();
- UCI_EVENTS.slice().reverse().forEach(e=>box.appendChild(uciRaceButton(e)));
+ const today=uciDate(new Date());
+ const next=UCI_EVENTS.filter(e=>e.end>=today),past=UCI_EVENTS.filter(e=>e.end<today).reverse();
+ [...next,...past].forEach(e=>box.appendChild(uciRaceButton(e)));
 });
 uciRender();
